@@ -8,17 +8,17 @@ image = Image.debian_slim().pip_install("torch", "transformers", "bitsandbytes",
 
 # This collects the secret from Modal.
 # Depending on your Modal configuration, you may need to replace "hf-secret" with "huggingface-secret"
-secrets = [modal.Secret.from_name("hf-secret")]
+secrets = [modal.Secret.from_name("huggingface-secret")]
 
 # Constants
 
 GPU = "T4"
 BASE_MODEL = "meta-llama/Meta-Llama-3.1-8B"
 PROJECT_NAME = "pricer"
-HF_USER = "ed-donner" # your HF name here! Or use mine if you just want to reproduce my results.
-RUN_NAME = "2024-09-13_13.04.39"
+HF_USER = "Dantoni94" # your HF name here! Or use mine if you just want to reproduce my results.
+RUN_NAME = "2025-08-31_12.02.17"
 PROJECT_RUN_NAME = f"{PROJECT_NAME}-{RUN_NAME}"
-REVISION = "e8d637df551603dc86cd7a1598a8f44af4d7ae36"
+REVISION = "c376662eb6f708e4fb666d352e34c125a357d202"
 FINETUNED_MODEL = f"{HF_USER}/{PROJECT_RUN_NAME}"
 
 

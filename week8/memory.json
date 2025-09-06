@@ -16,5 +16,50 @@
     },
     "estimate": 930.8824204895075,
     "discount": 225.88242048950747
+  },
+  {
+    "deal": {
+      "product_description": "The Arlo Essential XL 3-Camera Wireless Outdoor Security System features 2K resolution and powerful night vision capabilities, making it an excellent choice for home security. It is compatible with Amazon Alexa and Google Home, allowing for simple voice-activated control. This system is designed for both indoor and outdoor use, featuring a weather-resistant design for reliable monitoring. Users can easily access alerts and live footage through the Arlo app on their smartphones.",
+      "price": 150.0,
+      "url": "https://www.dealnews.com/products/Arlo/Arlo-Essential-XL-3-Camera-Wireless-Outdoor-Security-System/492646.html?iref=rss-f1912"
+    },
+    "estimate": 412.6321161720147,
+    "discount": 262.6321161720147
+  },
+  {
+    "deal": {
+      "product_description": "The Dell 15 13th-Gen. i7 Touch Laptop combines performance and versatility for a powerful computing experience. With a 15.6-inch touchscreen display and robust specifications including 16GB RAM and a 1TB SSD, it's designed for efficiency and productivity. The latest 13th Generation Intel Core i7-1355U CPU provides quick processing and multitasking capabilities. This laptop is perfect for users looking for a blend of performance and user-friendly interface.",
+      "price": 600.0,
+      "url": "https://www.dealnews.com/products/Dell/Dell-15-13-th-Gen-i7-15-6-Touch-Laptop-w-16-GB-RAM-and-1-TB-SSD/493576.html?iref=rss-c39"
+    },
+    "estimate": 868.064441856737,
+    "discount": 268.06444185673695
+  },
+  {
+    "deal": {
+      "product_description": "The Arlo Essential XL 3-Camera Wireless Outdoor Security System includes three 2K (1440p) resolution cameras that provide superior clarity for monitoring your property. Each camera is equipped with night vision capabilities, ensuring that your home is protected around the clock. They are designed for both indoor and outdoor use, providing weather-resistant housing to withstand the elements. The system is compatible with Amazon Alexa and Google Home for voice command use, making it an efficient and smart choice for home security enthusiasts.",
+      "price": 150.0,
+      "url": "https://www.dealnews.com/products/Arlo/Arlo-Essential-XL-3-Camera-Wireless-Outdoor-Security-System/492646.html?iref=rss-c196"
+    },
+    "estimate": 420.2430963316691,
+    "discount": 270.2430963316691
+  },
+  {
+    "deal": {
+      "product_description": "The Insignia F50 Series NS-55F501NA26 is a 55\" 4K HDR LED UHD Smart TV that combines stunning picture quality with a suite of smart features. This model supports HDR10 for vibrant colors and deep contrasts, bringing your favorite shows to life with an immersive viewing experience. It is equipped with built-in Fire TV, allowing quick access to thousands of streaming channels, and is compatible with Alexa for hands-free operation. With three HDMI ports, it offers ample connectivity for your devices, making it a versatile choice for any home entertainment setup.",
+      "price": 190.0,
+      "url": "https://www.dealnews.com/products/Insignia/Insignia-F50-Series-NS-55-F501-NA26-55-4-K-HDR-LED-UHD-Smart-TV/490922.html?iref=rss-c142"
+    },
+    "estimate": 388.95660971926753,
+    "discount": 198.95660971926753
+  },
+  {
+    "deal": {
+      "product_description": "The Rexing R316 is a dual-camera dash cam capable of capturing 4K recording resolution, providing clear and detailed footage from both the front and cabin. With a wide 170\u00b0 field of view, it ensures comprehensive coverage of the road and surroundings, while integrated WiFi and GPS functionality enable easy sharing and tracking of your journeys. This device is built to enhance your driving safety by documenting incidents and adding peace of mind on the road, making it an essential accessory for any vehicle owner.",
+      "price": 150.0,
+      "url": "https://www.dealnews.com/products/Rexing/Rexing-R316-4-K-Front-Cabin-Cam/493589.html?iref=rss-c238"
+    },
+    "estimate": 209.7295118278651,
+    "discount": 59.72951182786511
   }
 ]
